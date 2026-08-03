@@ -4,9 +4,9 @@ public class NumberThree {
 	  public static void main(String[] args) {
 		  Scanner myScanner = new Scanner(System.in);
 		  
-		  double firstTerm = 0;
-		  double diff = 0;
-		  double donors = 0;
+		  double firstTerm = 15000;
+		  double diff = 3000;
+		  double donors = 40;
 		  double ans = 0;
 		  double answer = 0;
 		  System.out.print("Enter The FirstTerm: ");
